@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rock Brasil — Clássicos e ícones</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --preto: #0d0d0d;
+      --vermelho: #e50914;
+      --cinza: #222;
+      --branco: #ffffff;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Oswald', sans-serif;
+      background: var(--preto);
+      color: var(--branco);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--vermelho);
+      padding: 20px;
+      text-align: center;
+    }
+
+    .brand {
+      font-family: 'Anton', sans-serif;
+      font-size: 2.2rem;
+      text-transform: uppercase;
+      color: var(--branco);
+      text-shadow: 3px 3px var(--cinza);
+      letter-spacing: 2px;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+    .menu a {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 600;
+      letter-spacing: 1px;
+      color: var(--branco);
+      text-transform: uppercase;
+      margin: 0 12px;
+      transition: 0.3s;
+    }
+    .menu a:hover {
+      color: var(--preto);
+      background: var(--branco);
+      padding: 6px 10px;
+      border-radius: 6px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(180deg, var(--cinza), var(--preto));
+    }
+    .hero h1 {
+      font-family: 'Anton', sans-serif;
+      font-size: 2.8rem;
+      color: var(--vermelho);
+      text-shadow: 4px 4px var(--cinza);
+      letter-spacing: 3px;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      color: #ddd;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .icons {
+      margin-top: 20px;
+      font-size: 1.8rem;
+    }
+    .icons i {
+      margin: 0 12px;
+      color: var(--vermelho);
+      transition: transform 0.3s;
+    }
+    .icons i:hover {
+      transform: scale(1.2) rotate(-10deg);
+      color: var(--branco);
+    }
+
+    section {
+      padding: 30px 20px;
+    }
+
+    h2 {
+      font-family: 'Anton', sans-serif;
+      color: var(--vermelho);
+      text-align: center;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      text-shadow: 2px 2px var(--cinza);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+      gap: 20px;
+    }
+    @media (max-width:700px){ .grid{grid-template-columns:1fr} }
+
+    .card {
+      background: var(--cinza);
+      border: 2px solid var(--vermelho);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.6);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.03);
+    }
+    .card img {
+      width: 100%;
+      height: 160px; /* menor altura */
+      object-fit: cover;
+    }
+    .card .content {
+      padding: 12px;
+    }
+    .card h3 {
+      font-family: 'Anton', sans-serif;
+      font-size: 1.3rem;
+      color: var(--vermelho);
+      text-transform: uppercase;
+      margin: 6px 0;
+    }
+    .card p {
+      font-size: 0.95rem;
+      color: #ddd;
+      margin-top: 6px;
+    }
+    .badge {
+      font-family: 'Oswald', sans-serif;
+      background: var(--vermelho);
+      color: var(--branco);
+      font-weight: bold;
+      padding: 3px 6px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+    }
+
+    footer {
+      background: var(--vermelho);
+      color: var(--branco);
+      text-align: center;
+      padding: 15px;
+      font-weight: bold;
+      font-family: 'Oswald', sans-serif;
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Rock Brasil</div>
+    <nav class="menu">
+      <a href="#home">Início</a>
+      <a href="#destaques">Bandas</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <h1>Clássicos e ícones do rock brasileiro</h1>
+      <p>Uma celebração das bandas que moldaram o som do Brasil.</p>
+      <div class="icons">
+        <i class="fa-solid fa-skull"></i>
+        <i class="fa-solid fa-guitar"></i>
+        <i class="fa-solid fa-drum"></i>
+        <i class="fa-solid fa-music"></i>
+      </div>
+    </section>
+
+    <section id="destaques">
+      <h2>Bandas destacadas</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="raimundos.jpg">
+          <div class="content">
+            <span class="badge">Hardcore</span>
+            <h3>Raimundos</h3>
+            <p>Fale sobre a banda Raimundos
+Raimundos é uma banda brasileira de punk rock e hardcore, formada em 1987 em Brasília. O nome da banda deriva de sua maior influência, o Ramones, e faz referência à origem nordestina de seus familiares. A formação original é composta por Rodolfo (vocal/guitarra), Digão (guitarra/backing vocals), Canisso (baixo) e Fred (bateria). O primeiro álbum da banda, lançado em 1994, foi a revolução do rock nacional, sendo a primeira banda a conquistar disco de ouro com um selo independente. A banda se destacou por seu sucesso, hit atrás de hit, grandes festivais e divisão de palco com bandas renomadas como Ramones, Sepultura e Iron Maiden.
+            </p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="jota-quest-pb.jpg">
+          <div class="content">
+            <span class="badge">Pop Rock</span>
+            <h3>Jota Quest</h3>
+            <p>Jota Quest é uma das bandas mais icônicas do cenário musical brasileiro, formada em 1993 na cidade de Belo Horizonte. A banda é conhecida por sua mistura de pop rock, reggae e soul, e por suas letras que falam sobre amor, relacionamentos e questões sociais, sempre com uma abordagem otimista e positiva. Desde o seu surgimento, Jota Quest lançou diversos álbuns que se tornaram sucessos nas paradas musicais, consolidando sua presença no mercado fonográfico nacional. A banda é formada por Rogério Flausino (vocal), Marco Túlio (guitarra), PJ (baixo), e Paulinho (bateria). Jota Quest começou como "J. Quest" e, para não serem processados pela Hanna-Barbera, adotou o nome "Jota Quest" no final da década de 1990. A banda se destacou por sua sonoridade única e letras envolventes, e desde o início, buscou inovar e trazer uma proposta diferente para a música brasileira.
+</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="NX-Zero-scaled.jpg">
+          <div class="content">
+            <span class="badge">Emo</span>
+            <h3>NX Zero</h3>
+            <p>NX Zero é uma banda brasileira de rock que se destacou na cena musical a partir dos anos 2000. Formada em São Paulo, a banda é conhecida por suas letras emotivas e melodias marcantes, misturando pop rock com influências do emo. O grupo começou sua carreira com o álbum "Diálogo?" em 2004 e rapidamente se tornou popular, com sucessos como "Pela Última Vez" e "Razões e Emoções". A banda teve um hiato de seis anos, mas retornou com a turnê "Cedo ou Tarde" em 2023, encerrando a turnê no dia 16 de dezembro em São Paulo. Os integrantes, Di Ferrero, Gee Rocha, Daniel Weksler, Caco Grandino e Filipe Ricardo, compartilham uma forte conexão pessoal e musical, o que facilitou o reencontro e o retorno da banda aos palcos.</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="OIP.webp">
+          <div class="content">
+            <span class="badge">Humor</span>
+            <h3>Mamonas Assassinas</h3>
+            <p>Mamonas Assassinas foi uma banda brasileira de rock cômico que conquistou o país na década de 1990. Com letras irreverentes e uma mistura única de estilos musicais, o grupo deixou um legado inesquecível na música brasileira. A banda, anteriormente chamada de Utopia, começou sua trajetória em 1989 e se destacou por suas performances humorísticas e suas composições que combinavam pop rock com gêneros populares como sertanejo, brega, heavy metal, pagode, forró, música mexicana, reggae e vira. O único álbum de estúdio gravado pela banda, "Mamonas Assassinas", lançado em junho de 1995, vendeu mais de 3 milhões de cópias no Brasil, sendo certificado com disco de diamante comprovado pela ABPD. O sucesso da banda durou cerca de sete meses, de 23 junho de 1995 a 2 de março de 1996, quando o grupo foi vítima de um acidente aéreo fatal sobre a Serra da Cantareira, o que causou grande comoção nacional</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="Paralamas-Do-Sucesso.webp">
+          <div class="content">
+            <span class="badge">Reggae Rock</span>
+            <h3>Paralamas do Sucesso</h3>
+            <p>Os Paralamas do Sucesso, formados em 1982, são uma das bandas mais icônicas do rock brasileiro. Compostos por Herbert Vianna (voz e guitarra), Bi Ribeiro (baixo) e João Barone (bateria), a banda se destacou pela sua mistura de rock, reggae e ska, além de incorporar ritmos latinos e africanos em suas composições. O nome da banda, que se tornou uma marca registrada, foi escolhido em uma brincadeira e reflete a originalidade da banda. Os Paralamas do Sucesso conquistaram o público com canções que abordam temas sociais e cotidianos, como "Alagados" e "Lanterna dos Afogados", e se tornaram hinos do rock nacional. A banda continua a ser uma referência na música brasileira, influenciando novas gerações de músicos e consolidando seu legado. </p>
+          </div>
+        </div>
+       <div class="card">
+          <img src="baraovermelho.jpg">
+          <div class="content">
+            <span class="badge">BLUES ROCK</span>
+            <h3>Barão Vermelhos</h3>
+            <p>A banda Barão Vermelho é uma das mais icônicas do rock brasileiro, formada em 1981 no Rio de Janeiro. A banda, que se destacou por seus sucessos como "Pro Dia Nascer Feliz", "Bete Balanço", "Por Você" e "Puro Êxtase", é considerada uma das mais importantes e influentes do rock brasileiro da década de 1980. Desde a saída de Cazuza em 1985, a banda passou por várias mudanças em sua formação, sendo o baterista Guto Goffi o único a se fazer presente em todas elas. Atualmente, a banda é composta por Rodrigo Suricato, Maurício Barros, Guto Goffi e Fernando Magalhães.</p>
+          </div>
+        </div>
+
+           </section>
+
+    <section id="sobre">
+      <h2>Sobre</h2>
+      <p style="text-align:center">Este site celebra o rock brasileiro que não são tão falados no Brasil.</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Rock Brasil — Feito no Brasil 🔥
+  </footer>
+</body>
+</html>
